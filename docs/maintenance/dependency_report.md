@@ -1,0 +1,76 @@
+## **Name:** Matthew McGilvery
+**Date:** June 18, 2026
+**Topic:** Website Dependency and Script Report
+
+# Dependency and Script Report
+
+Generated: 2026-06-18T17:25:54-07:00
+
+## package.json Scripts
+{
+  "name": "website",
+  "version": "1.0.0",
+  "repository": "git@github.com:alii/website.git",
+  "author": "Alistair Smith <hi@alistair.sh>",
+  "license": "Apache-2.0",
+  "private": true,
+  "packageManager": "bun@1.0.0",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "devDependencies": {
+    "@tailwindcss/forms": "^0.5.7",
+    "@types/common-tags": "^1.8.4",
+    "@types/cookie": "^0.6.0",
+    "@types/jsonwebtoken": "^9.0.5",
+    "@types/jwa": "^2.0.3",
+    "@types/react": "^18.2.47",
+    "@types/react-dom": "^18.2.18",
+    "@types/uuid": "^9.0.7",
+    "autoprefixer": "^10.4.16",
+    "danger": "^11.3.1",
+    "eslint": "8.56.0",
+    "eslint-config-next": "14.0.4",
+    "postcss": "^8.4.33",
+    "prettier": "^3.2.2",
+    "prettier-plugin-tailwindcss": "^0.5.11",
+    "sharp": "^0.33.2",
+    "tailwindcss": "^3.4.1",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "@marsidev/react-turnstile": "^0.4.1",
+    "@otters/monzo": "^2.1.2",
+    "alistair": "^1.5.6",
+    "bwitch": "^0.1.3",
+    "clsx": "^2.1.0",
+    "common-tags": "^1.8.2",
+    "cookie": "^0.6.0",
+    "dayjs": "^1.11.10",
+    "dotenv": "^16.3.1",
+    "envsafe": "^2.0.3",
+    "framer-motion": "^10.18.0",
+    "jsonwebtoken": "^9.0.2",
+    "jwa": "^2.0.0",
+    "next": "^14.0.4",
+    "nextkit": "^3.4.3",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-hot-toast": "^2.4.1",
+    "react-icons": "^5.0.1",
+    "use-lanyard": "^1.5.2",
+    "uuid": "^9.0.1",
+    "zod": "^3.22.4"
+  }
+}
+
+## Available Runtime
+node: missing
+bun: missing
+npm: missing
+
+## Lockfiles
+./bun.lockb
